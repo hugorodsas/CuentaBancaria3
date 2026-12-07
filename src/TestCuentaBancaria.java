@@ -1,5 +1,6 @@
 public class TestCuentaBancaria {
     public static void main() {
+        //Hacemos el main
         CuentaBancaria cuentaMaria = new CuentaBancaria("Maria",101);
 
         System.out.println(cuentaMaria);
